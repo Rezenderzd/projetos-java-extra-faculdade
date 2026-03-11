@@ -1,6 +1,6 @@
 package br.com.alura.audiocast.classificacao;
 
-public class MinhasPreferidas {
+public class Usuario {
 
     public void minhasFavoritas(Audio audio){
         if(audio.getNota()>8){

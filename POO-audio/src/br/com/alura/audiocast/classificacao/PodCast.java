@@ -1,14 +1,20 @@
 package br.com.alura.audiocast.classificacao;
 
-public class PodCast extends Audio{
+public class Podcast extends Audio{
     private String autor;
     private String tema;
+
+    public Podcast(String titulo, String tema, String autor){
+        super(titulo);
+        this.setTema(tema);
+        this.setAutor(autor);
+    }
 
     public String getAutor() {
         return autor;
     }
 
-    public void setAutor(String autor) {
+    private void setAutor(String autor) {
         this.autor = autor;
     }
 
@@ -16,7 +22,7 @@ public class PodCast extends Audio{
         return tema;
     }
 
-    public void setTema(String tema) {
+    private void setTema(String tema) {
         this.tema = tema;
     }
 

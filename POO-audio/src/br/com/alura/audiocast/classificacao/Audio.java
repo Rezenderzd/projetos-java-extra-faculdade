@@ -13,9 +13,9 @@ public class Audio implements Metodos{
         return titulo;
     }
 
-    public void setTitulo(String titulo) {
+    public Audio(String titulo){
         this.titulo = titulo;
-    }
+    } //cria um constutor com o nome Audio para armazenar o título para usar na classe música
 
     public int getQuantidadeCurtidas() {
         return quantidadeCurtidas;

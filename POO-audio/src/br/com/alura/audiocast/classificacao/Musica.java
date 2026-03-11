@@ -4,11 +4,17 @@ public class Musica extends Audio{
     private String cantor;
     private String tipoMusica;
 
+    public Musica(String titulo, String cantor, String tipoMusica){
+        super(titulo);
+        this.setCantor(cantor);
+        this.setTipoMusica(tipoMusica);
+    }
+
     public String getTipoMusica() {
         return tipoMusica;
     }
 
-    public void setTipoMusica(String tipoMusica) {
+    private void setTipoMusica(String tipoMusica) {
         this.tipoMusica = tipoMusica;
     }
 
@@ -16,7 +22,7 @@ public class Musica extends Audio{
         return cantor;
     }
 
-    public void setCantor(String cantor) {
+    private void setCantor(String cantor) {
         this.cantor = cantor;
     }
 
