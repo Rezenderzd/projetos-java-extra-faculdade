@@ -6,6 +6,13 @@ public class Serie extends Titulo {
     private int episodiosPorTemporada;
     private int minutosPorEpisodio;
 
+    public Serie (String nome, int anoDeLancamento, int temporadas, int episodiosPorTemporada, int minutosPorEpisodio){
+        super(nome,anoDeLancamento);
+        this.setTemporadas(temporadas);
+        this.setEpisodiosPorTemporada(episodiosPorTemporada);
+        this.setDuracaoEmMinutos(minutosPorEpisodio);
+    }
+
     public int getTemporadas() {
         return temporadas;
     }
@@ -41,5 +48,10 @@ public class Serie extends Titulo {
     @Override
     public int getDuracaoEmMinutos() {
         return temporadas * episodiosPorTemporada * minutosPorEpisodio;
+    }
+
+    @Override
+    public String toString() {
+        return String.format("Serie %s (%d)", this.getNome(), this.getAnoDeLancamento());
     }
 }
